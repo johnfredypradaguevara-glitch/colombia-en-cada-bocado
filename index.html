@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Colombia en Cada Bocado: un recorrido por la cultura gastronómica colombiana.">
+
+    <title>Colombia en Cada Bocado</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <style>
+.slider .slider-contenedor .slide {
+    display: none !important;
+}
+
+.slider .slider-contenedor .slide.activo {
+    display: block !important;
+}
+
+.slider .slider-contenedor .slide img {
+    width: 100% !important;
+    height: 220px !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+</style>
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <div>
+                <h1 data-es="Colombia en Cada Bocado"
+    data-en="Colombia in Every Bite">
+    Colombia en Cada Bocado
+</h1>
+                <p data-es="Un recorrido por la cultura gastronómica colombiana."
+   data-en="A journey through Colombian gastronomic culture.">
+    Un recorrido por la cultura gastronómica colombiana.
+</p>
+            </div>
+
+            <nav aria-label="Navegación principal">
+
+                <a href="index.html"
+   data-es="Inicio"
+   data-en="Home">
+   Inicio
+</a>
+
+               
+<div class="menu-desplegable" id="menuRegiones">
+
+    <a href="regiones.html"
+       data-es="Regiones"
+       data-en="Regions">
+        Regiones
+    </a>
+
+    <div class="submenu" id="submenuRegiones">
+        <a href="regiones.html" data-es="Caribe" data-en="Caribbean">Caribe</a>
+        <a href="regiones.html" data-es="Andina" data-en="Andean">Andina</a>
+        <a href="regiones.html" data-es="Pacífica" data-en="Pacific">Pacífica</a>
+        <a href="regiones.html" data-es="Amazonía" data-en="Amazon">Amazonía</a>
+        <a href="regiones.html" data-es="Orinoquía" data-en="Orinoquía">Orinoquía</a>
+        <a href="regiones.html" data-es="Insular" data-en="Insular">Insular</a>
+    </div>
+
+</div>
+
+
+                <a href="platos.html"
+   data-es="Sabores"
+   data-en="Flavors">
+   Sabores
+</a>
+
+
+                <button id="idiomaBtn" type="button">
+                    EN
+                </button>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <main>
+        <p id="mensajeHorario" class="mensaje-horario"></p>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-imagen">
+
+                <img
+                    src="images/colombia.jpg"
+                    alt="Platos tradicionales de la gastronomía colombiana">
+
+            </div>
+
+            <div class="hero-contenido">
+
+                <span class="etiqueta">
+                    <h2 data-es="Sabores de Colombia"
+    data-en="Flavors of Colombia">
+    Sabores de Colombia
+</h2>
+                </span>
+
+<h2 data-es="Descubre Colombia a través de sus sabores"
+    data-en="Discover Colombia through its flavors">
+    Descubre Colombia a través de sus sabores
+</h2>
+<p data-es="Un recorrido por las regiones, ingredientes, preparaciones y tradiciones que hacen parte de la diversidad gastronómica colombiana."
+   data-en="A journey through the regions, ingredients, preparations and traditions that are part of Colombia's gastronomic diversity.">
+    Un recorrido por las regiones, ingredientes, preparaciones y tradiciones que hacen parte de la diversidad gastronómica colombiana.
+</p>
+               <a class="boton" href="regiones.html"
+   data-es="Explorar regiones"
+   data-en="Explore regions">
+    Explorar regiones
+</a>
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCCIÓN -->
+
+        <section class="introduccion">
+
+            <h2 data-es="Sabores que cuentan historias"
+    data-en="Flavors that tell stories">
+    Sabores que cuentan historias
+</h2>
+
+            <p data-es="Para mí, la gastronomía colombiana representa una manera de acercarnos a la diversidad del país. Cada preparación está relacionada con un territorio, sus ingredientes y sus tradiciones."
+   data-en="For me, Colombian gastronomy is a way of getting closer to the country's diversity. Each dish is connected to a territory, its ingredients and its traditions.">
+    Para mí, la gastronomía colombiana representa una manera de acercarnos a la diversidad del país. Cada preparación está relacionada con un territorio, sus ingredientes y sus tradiciones.
+</p>
+
+        </section>
+
+
+<!-- SLIDER DE GASTRONOMÍA -->
+<section class="slider">
+    <div class="slider-contenedor">
+
+        <div class="slide activo">
+            <img src="images/colombia.jpg" alt="Gastronomía tradicional colombiana">
+            <h3>Sabores de Colombia</h3>
+        </div>
+
+        <div class="slide">
+            <img src="images/bandeja-paisa.jpg" alt="Bandeja paisa tradicional">
+            <h3>Bandeja Paisa</h3>
+        </div>
+
+        <div class="slide">
+            <img src="images/arepa-huevo.jpg" alt="Arepa de huevo tradicional">
+            <h3>Arepa de Huevo</h3>
+        </div>
+
+        <button class="slider-anterior" type="button" onclick="cambiarSlide(-1)" aria-label="Imagen anterior">&#10094;</button>
+        <button class="slider-siguiente" type="button" onclick="cambiarSlide(1)" aria-label="Imagen siguiente">&#10095;</button>
+
+    </div>
+</section>
+<!-- FIN DEL SLIDER -->
+
+        <!-- REGIONES -->
+
+        <section class="seccion">
+
+            <div class="titulo-seccion">
+
+                <span>01</span>
+
+                <div>
+                    <h2 data-es="Sabores de nuestro territorio"
+    data-en="Flavors of our territory">
+    Sabores de nuestro territorio
+</h2>
+
+                   <p data-es="Conoce algunas de las regiones que hacen parte de la diversidad gastronómica de Colombia."
+   data-en="Discover some of the regions that are part of Colombia's gastronomic diversity.">
+    Conoce algunas de las regiones que hacen parte de la diversidad gastronómica de Colombia.
+</p>
+                </div>
+
+            </div>
+
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+
+                    <div class="icono-region">🌴</div>
+
+                   <h3 data-es="Región Caribe"
+    data-en="Caribbean Region">
+    Región Caribe
+</h3>
+
+                    <p data-es="Una cocina influenciada por el territorio, el mar y diferentes tradiciones culturales."
+   data-en="A cuisine influenced by the territory, the sea and different cultural traditions.">
+    Una cocina influenciada por el territorio, el mar y diferentes tradiciones culturales.
+</p>
+
+            <a href="regiones.html#caribe"
+   class="enlace"
+   data-es="Conocer región"
+   data-en="Explore region">
+    Conocer región
+</a>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <div class="icono-region">⛰️</div>
+
+                   <h3 data-es="Región Andina"
+    data-en="Andean Region">
+    Región Andina
+</h3>
+
+                    <p data-es="Preparaciones que reflejan la diversidad de los territorios de montaña."
+   data-en="Dishes that reflect the diversity of mountain territories.">
+    Preparaciones que reflejan la diversidad de los territorios de montaña.
+</p>
+
+          <a href="regiones.html#andina"
+   class="enlace"
+   data-es="Conocer región"
+   data-en="Explore region">
+    Conocer región
+</a>
+
+                </article>
+
+
+                <article class="tarjeta">
+
+                    <div class="icono-region">🌊</div>
+
+                    <h3 data-es="Región Pacífica"
+    data-en="Pacific Region">
+    Región Pacífica
+</h3>
+
+                    <p data-es="Sabores relacionados con sus comunidades, productos locales y riqueza natural."
+   data-en="Flavors connected to their communities, local products and natural richness.">
+    Sabores relacionados con sus comunidades, productos locales y riqueza natural.
+</p>
+
+           <a href="regiones.html#pacifica"
+   class="enlace"
+   data-es="Conocer región"
+   data-en="Explore region">
+    Conocer región
+</a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLATOS -->
+
+        <section class="seccion platos-destacados">
+
+            <div class="titulo-seccion">
+
+                <span>02</span>
+
+                <div>
+                    <h2 data-es="Platos destacados"
+    data-en="Featured Dishes">
+    Platos destacados
+</h2>
+
+                    <p data-es="Una pequeña muestra de la riqueza gastronómica colombiana."
+   data-en="A small sample of Colombia's gastronomic richness.">
+    Una pequeña muestra de la riqueza gastronómica colombiana.
+</p>
+                </div>
+
+            </div>
+
+
+            <div class="platos">
+
+                <article class="plato">
+
+                    <img
+                        src="images/ajiaco.jpg"
+                        alt="Ajiaco santafereño servido en un plato">
+
+                    <div class="plato-contenido">
+
+                        <span>REGIÓN ANDINA</span>
+
+               <h3 data-es="Ajiaco"
+    data-en="Ajiaco">
+    Ajiaco
+</h3>
+
+                        <p>
+                            <p data-es="Preparación tradicional asociada principalmente con Bogotá y el altiplano."
+   data-en="A traditional dish mainly associated with Bogotá and the highlands.">
+    Preparación tradicional asociada principalmente con Bogotá y el altiplano.
+</p>
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="plato">
+
+                    <img
+                        src="images/bandeja-paisa.jpg"
+                        alt="Bandeja paisa con diferentes ingredientes">
+
+                    <div class="plato-contenido">
+
+                        <span>REGIÓN ANDINA</span>
+
+                        <h3 data-es="Bandeja Paisa"
+    data-en="Bandeja Paisa">
+    Bandeja Paisa
+</h3>
+
+                        <p data-es="Plato tradicional relacionado con Antioquia y la región paisa."
+   data-en="A traditional dish associated with Antioquia and the Paisa region.">
+    Plato tradicional relacionado con Antioquia y la región paisa.
+</p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="plato">
+
+                    <img
+                        src="images/lechona.jpg"
+                        alt="Lechona tradicional colombiana">
+
+                    <div class="plato-contenido">
+
+                        <span>REGIÓN ANDINA</span>
+
+                        <h3 data-es="Lechona"
+    data-en="Lechona">
+    Lechona
+</h3>
+
+                        <p data-es="Preparación tradicional relacionada con el Tolima y otras zonas del país."
+   data-en="A traditional dish associated with Tolima and other areas of the country.">
+    Preparación tradicional relacionada con el Tolima y otras zonas del país.
+</p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+
+            <div class="centrar">
+
+                <a class="boton" href="platos.html"
+   data-es="Ver todos los sabores"
+   data-en="View all flavors">
+    Ver todos los sabores
+</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <div class="contenedor footer-contenido">
+
+            <div>
+
+                <h2 data-es="Colombia en Cada Bocado"
+    data-en="Colombia in Every Bite">
+    Colombia en Cada Bocado
+</h2>
+
+                <p>
+                    <p data-es="Un recorrido por la cultura gastronómica colombiana."
+   data-en="A journey through Colombian gastronomic culture.">
+    Un recorrido por la cultura gastronómica colombiana.
+</p>
+                </p>
+
+            </div>
+
+            <div>
+
+                <p data-es="Proyecto académico • Programación Web"
+   data-en="Academic project • Web Programming">
+    Proyecto académico • Programación Web
+</p>
+
+                <p>
+                    © 2026
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
